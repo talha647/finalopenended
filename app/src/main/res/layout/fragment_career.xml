@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="?attr/colorSurface">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Career &amp; Interview Tools"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Explore 200+ Careers Button (Featured) -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_explore_careers"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌟 Explore 200+ Careers (Tech &amp; Real World)"
+            android:layout_marginBottom="12dp"
+            android:padding="12dp" />
+
+        <!-- Career Roadmap Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="3dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Android Developer Career Roadmap"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="1. Java Fundamentals\n2. Object-Oriented Programming\n3. Android Activities &amp; XML Layouts\n4. Room Database &amp; SQLite\n5. REST APIs &amp; Gemini AI Integration\n6. MVVM Architecture &amp; Repository pattern"
+                    android:textSize="14sp" />
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Tool Action Buttons -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_skill_gap"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="AI Skill Gap Analyzer"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_resume"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Analyze Resume with AI"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_mock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Start AI Mock Interview"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_cover"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Generate Cover Letter"
+            android:layout_marginBottom="8dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_tool_tracker"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Job Application Tracker"
+            style="?attr/materialButtonOutlinedStyle" />
+
+    </LinearLayout>
+</ScrollView>

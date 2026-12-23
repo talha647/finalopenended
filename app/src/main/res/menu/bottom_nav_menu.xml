@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_jobs"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Jobs" />
+    <item
+        android:id="@+id/nav_ai"
+        android:icon="@android:drawable/ic_menu_send"
+        android:title="AI Chat" />
+    <item
+        android:id="@+id/nav_saving"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="Savings" />
+    <item
+        android:id="@+id/nav_career"
+        android:icon="@android:drawable/ic_menu_manage"
+        android:title="Career" />
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile" />
+</menu>
